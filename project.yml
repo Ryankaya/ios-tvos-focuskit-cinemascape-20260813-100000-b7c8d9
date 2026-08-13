@@ -1,0 +1,26 @@
+name: CinemaScape
+options:
+  bundleIdPrefix: com.ryankaya
+  deploymentTarget:
+    tvOS: "16.0"
+  xcodeVersion: "15.0"
+targets:
+  CinemaScape:
+    type: application
+    platform: tvOS
+    sources:
+      - CinemaScape
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ryankaya.cinemascape
+        SWIFT_VERSION: 5.9
+        TARGETED_DEVICE_FAMILY: "3"
+        DEVELOPMENT_TEAM: ""
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    info:
+      path: CinemaScape/Info.plist
+      properties:
+        UILaunchScreen: {}
+    entitlements:
+      path: CinemaScape/CinemaScape.entitlements
